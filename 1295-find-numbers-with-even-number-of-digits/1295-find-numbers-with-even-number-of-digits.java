@@ -5,7 +5,7 @@ class Solution {
             int n=nums[i];
             int digit=0;
             while(n>0){
-                int rem=n%10;
+                //int rem=n%10;
                 n=n/10;
                 digit++;
             }
